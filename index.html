@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUCKY PINK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>LUCKY PINK</h1>
+        <p class="subtitle">今日のあなたのラッキーピンクを占います</p>
+        
+        <div class="input-group">
+            <label for="birthday">Date of Birth</label>
+            <input type="date" id="birthday">
+        </div>
+
+        <div class="input-group">
+            <fieldset>
+                <legend>今の気分は？</legend>
+                <div class="radio-group">
+                    <input type="radio" id="mood1" name="mood" value="energetic" checked>
+                    <label for="mood1">ワクワク</label>
+                    <input type="radio" id="mood2" name="mood" value="calm">
+                    <label for="mood2">落ち着きたい</label>
+                    <input type="radio" id="mood3" name="mood" value="focused">
+                    <label for="mood3">集中したい</label>
+                </div>
+            </fieldset>
+        </div>
+
+        <!-- ▼ ランダムな質問がここに表示されます ▼ -->
+        <div id="random-questions-container"></div>
+
+        <button id="fortune-button">占う</button>
+
+        <div id="result" class="hidden">
+            <h2>あなたのラッキーピンクは…</h2>
+            <div id="result-color-box"></div>
+            <p id="result-color-name"></p>
+            <p id="result-color-code"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
